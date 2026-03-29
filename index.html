@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Oferta Especial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 14px;
+      margin-bottom: 20px;
+      color: #cbd5f5;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #22c55e;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #16a34a;
+    }
+
+    .msg {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #22c55e;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Ganhe um Vale de R$20</h1>
+    <p>Cadastre-se agora e receba seu benefício exclusivo</p>
+
+    <input type="text" id="nome" placeholder="Seu nome">
+    <input type="email" id="email" placeholder="Seu melhor email">
+
+    <button onclick="capturar()">Quero meu vale</button>
+
+    <div class="msg" id="msg">Cadastro realizado com sucesso!</div>
+  </div>
+
+  <script>
+    function capturar() {
+      var nome = document.getElementById("nome").value;
+      var email = document.getElementById("email").value;
+
+      if(nome === "" || email === "") {
+        alert("Preencha todos os campos!");
+        return;
+      }
+
+      console.log("Nome:", nome);
+      console.log("Email:", email);
+
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
